@@ -302,6 +302,6 @@ A document is ready only if every answer is yes:
 - Constraints appears only when there are exceptions, and every exception has a date, requester, and scope.
 - Exceptions have a date, requester, and scope.
 - History is reverse-chronological and the version matches the first row.
-- Project documents have DP, DA, DF, the `---` separator, references as links, and closed items struck through.
+- Project documents (`presets/project.md`) confirm optional sections, omit unused ones, use DM, DO, TD, RF without sub-fields on DO/TD, use the `---` separator when both DO and TD exist, keep references as links, and strike through closed items (deprecated `project-v1` uses DP, DA, DF).
 - The template was applied and conflicts are recorded.
 - There are no placeholders, dead links, duplicate IDs, or duplicate anchors.

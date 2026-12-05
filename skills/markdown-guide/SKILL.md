@@ -1,6 +1,6 @@
 ---
 name: markdown-guide
-description: Create or update Markdown documents with an abstract, anchors and navigation, reverse-chronological change history, semantic lists (DP/DA/DF), and extensible rules via presets, templates, and custom rules. Use when writing, reviewing, or updating a .md file.
+description: Create or update Markdown documents with an abstract, anchors and navigation, reverse-chronological change history, semantic lists (DP/DA/DF, DM/DO/TD), and extensible rules via presets, templates, and custom rules. Use when writing, reviewing, or updating a .md file.
 metadata:
   version: "2.0.0"
   opencode/autoinvoke: false
@@ -43,7 +43,7 @@ G6 — **Constraints.** Add `## Constraints` only when there is an exception to 
 
 G7 — **Templates.** If a template or directory is specified, follow it. If the template cannot be inferred, ask which to use. Core rules win; record conflicts in `## Constraints`.
 
-G8 — **Projects.** Use `presets/project.md`: `## Decisions made`, `## Open decisions`, `---`, `### To do`, references as links, closed items struck.
+G8 — **Projects.** Use `presets/project.md`: ask which optional sections (`Abstract`, `Context and goal`, `Decisions made`, `Open decisions`, `Todo`, `References`) are needed and omit the rest; use `DM`/`DO`/`TD`/`RF` without sub-fields on `DO`/`TD`, `---` + `### Todo` when both exist, references as links, closed items struck.
 
 G9 — **Style.** English by default. Minimal, precise, no filler or emoji. ISO dates.
 
@@ -119,7 +119,7 @@ P8 — Deliver and report presets, templates, and exceptions.
 
 ## Project
 
-Use `presets/project.md`; see `examples/example-project.md`. `## Decisions made` and `## Open decisions` are mandatory. Separate DA and DF with `---` and `### To do`. Strike closed items.
+Use `presets/project.md`; see `examples/example-project.md`. Ask which optional sections (`Abstract`, `Context and goal`, `Decisions made`, `Open decisions`, `Todo`, `References`) are needed and omit the rest. Use `DM`, `DO`, `TD`, and `RF` without sub-fields on `DO`/`TD`. Separate `DO` and `TD` with `---` and `### Todo`. Strike closed items. (`project-v1` is deprecated and kept disabled for legacy `DP`/`DA`/`DF` reference.)
 
 ## Presets
 
@@ -159,6 +159,6 @@ C9 — Constraints appears only when exceptions exist; every exception is record
 
 C10 — History reverse-chronological; version aligned.
 
-C11 — Project: DP/DA/DF, `---`, links, struck items.
+C11 — Project: optional sections confirmed, DM/DO/TD/RF, `---`, links, struck items.
 
 C12 — Template confirmed; conflicts recorded; no placeholders or dead links.

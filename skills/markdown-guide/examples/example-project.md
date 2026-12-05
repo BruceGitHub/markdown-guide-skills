@@ -32,9 +32,9 @@ Replace local authentication with OIDC, reduce managed credentials, and complete
 
 | Prefix | Meaning | Scope |
 | --- | --- | --- |
-| DP | Decision made | Decisions made |
-| DA | Open decision | Open decisions |
-| DF | To do | Open decisions, To do |
+| DM | Decision made | Decisions made |
+| DO | Open decision | Open decisions |
+| TD | Todo | Open decisions, Todo |
 | RF | Reference | References |
 | V | Constraint | Constraints |
 | OB | Objective | Context and goal |
@@ -54,40 +54,29 @@ The service controls access to three internal applications. Today each applicati
 <a id="s-decisions-made"></a>
 ## Decisions made
 
-- <a id="dp1"></a>**DP1 — Adopt OIDC with the corporate provider.** Date: 2026-09-12. Ref.: [RF1](#rf1), [RF3](#rf3).
-- <a id="dp2"></a>**DP2 — Keep the local fallback for 90 days.** Date: 2026-09-26. Ref.: [RF4](#rf4).
-- <a id="dp3"></a>**DP3 — Use PKCE for public clients.** Date: 2026-10-10. Ref.: [RF2](#rf2).
-- <a id="dp4"></a>**DP4 — Migrate mobile clients first.** Date: 2026-10-18. Source: [DA2](#da2). Ref.: [RF4](#rf4).
+- <a id="dm1"></a>**DM1 — Adopt OIDC with the corporate provider.** Date: 2026-09-12. Ref.: [RF1](#rf1), [RF3](#rf3).
+- <a id="dm2"></a>**DM2 — Keep the local fallback for 90 days.** Date: 2026-09-26. Ref.: [RF4](#rf4).
+- <a id="dm3"></a>**DM3 — Use PKCE for public clients.** Date: 2026-10-10. Ref.: [RF2](#rf2).
+- <a id="dm4"></a>**DM4 — Migrate mobile clients first.** Date: 2026-10-18. Source: [DO2](#do2). Ref.: [RF4](#rf4).
 
 [↑ Back to top](#top) · [← Back](./README.md#s-index)
 
 <a id="s-open-decisions"></a>
 ## Open decisions
 
-- <a id="da1"></a>**DA1 — Service token management.**
-  - Owner: Security Team
-  - Due date: 2026-11-15
-  - Ref.: [RF4](#rf4)
+- <a id="do1"></a>**DO1 — Service token management.** Define how service accounts rotate tokens.
 
-- <a id="da2"></a>~~**DA2 — Client migration order.**~~ → [DP4](#dp4) (2026-10-18).
-  - Outcome: mobile clients before web clients.
+- <a id="do2"></a>~~**DO2 — Client migration order.**~~ → [DM4](#dm4) (2026-10-18).
 
 ---
 
-### To do
+### Todo
 
-- <a id="df1"></a>**DF1 — Complete the OIDC client inventory.**
-  - Status: in progress
-  - Owner: Platform Team
-  - Due date: 2026-10-31
-  - Ref.: [RF4](#rf4)
+- <a id="td1"></a>**TD1 — Complete the OIDC client inventory.** List all three internal apps and their callbacks.
 
-- ~~**DF2 — Write the rollback plan.**~~ (done 2026-10-02, [DP2](#dp2)).
+- ~~**TD2 — Write the rollback plan.**~~ (done 2026-10-02, [DM2](#dm2)).
 
-- <a id="df3"></a>**DF3 — Run the provider load test.**
-  - Status: to do
-  - Owner: SRE
-  - Due date: 2026-11-08
+- <a id="td3"></a>**TD3 — Run the provider load test.** Verify peak login throughput before rollout.
 
 [↑ Back to top](#top) · [← Back](./README.md#s-index)
 
@@ -113,8 +102,8 @@ The service controls access to three internal applications. Today each applicati
 
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
-| 1.2.0 | 2026-10-21 | M. Bianchi | Closed DA2 with DP4; updated DF1 and RF4. |
-| 1.1.0 | 2026-10-10 | M. Bianchi | Added DP3, RF2, and DF3; updated DA1. |
-| 1.0.0 | 2026-09-12 | M. Bianchi | Initial version: DP1, DP2, DA1, DA2, DF1, DF2, and RF1, RF3, RF4. |
+| 1.2.0 | 2026-10-21 | M. Bianchi | Closed DO2 with DM4; updated TD1 and RF4. |
+| 1.1.0 | 2026-10-10 | M. Bianchi | Added DM3, RF2, and TD3; updated DO1. |
+| 1.0.0 | 2026-09-12 | M. Bianchi | Initial version: DM1, DM2, DO1, DO2, TD1, TD2, and RF1, RF3, RF4. |
 
 [↑ Back to top](#top) · [← Back](./README.md#s-index)

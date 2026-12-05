@@ -176,7 +176,7 @@ Built-in presets:
 
 | Preset | Use |
 | --- | --- |
-| `project` | Project plans, specifications, architecture notes, and decision logs. |
+| `project` | Project plans, specifications, architecture notes, and decision logs (DM/DO/TD/RF, optional sections; supersedes `project-v1`). |
 | `development-plan` | Track phases, open questions, decisions, tasks, new items, and progress. |
 | `meeting-notes` | Decisions and actions from a meeting. |
 | `adr` | One architecture decision with consequences and alternatives. |

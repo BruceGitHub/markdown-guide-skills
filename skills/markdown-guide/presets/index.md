@@ -4,7 +4,8 @@ Presets add rules for a document type. Core rules stay active. A preset cannot r
 
 | ID | File | Version | Status | Applies to | Requires |
 | --- | --- | --- | --- | --- | --- |
-| project | [project.md](./project.md) | 1.0.0 | active | project, plan, specification, architecture, decision | — |
+| project | [project.md](./project.md) | 2.0.0 | active | project, plan, specification, architecture, decision | — |
+| project-v1 | [project-v1.md](./project-v1.md) | 1.1.0 | disabled | project, plan, specification, architecture, decision | — |
 | development-plan | [development-plan.md](./development-plan.md) | 1.0.0 | active | development plan, dev plan, implementation plan, delivery plan, tracking | — |
 | meeting-notes | [meeting-notes.md](./meeting-notes.md) | 1.0.0 | active | meeting, minutes | — |
 | adr | [adr.md](./adr.md) | 1.0.0 | active | adr, architecture decision, decision record | — |

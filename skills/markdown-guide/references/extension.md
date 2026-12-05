@@ -161,7 +161,7 @@ Rules:
 
 Included presets:
 
-- `project` — project document with DP, DA, DF, references, and history.
+- `project` — project document with DM, DO, TD, RF, optional sections, references, and history (`project-v1` is disabled/deprecated).
 - `development-plan` — track phases, open questions, decisions, tasks, new items, and progress.
 - `meeting-notes` — meeting notes with decisions and actions.
 - `adr` — architecture decision record.

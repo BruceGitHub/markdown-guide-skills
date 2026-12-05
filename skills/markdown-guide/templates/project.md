@@ -1,4 +1,4 @@
-<!-- Project template. Replace every {{...}} and remove this comment. If Parent is not set, use #s-index in back links. If Parent exists, add the back link to the Index row too. -->
+<!-- Project template (v2.0.0). Replace every {{...}} and remove this comment. Abstract, Context and goal, Decisions made, Open decisions, Todo, and References are optional: ask which sections are needed and omit unused sections, their Index entries, and unused Legend rows. If Todo is kept without Open decisions, use ## Todo with #s-todo. If Parent is not set, use #s-index in back links; if Parent exists, add the back link to the Index row too. -->
 
 <a id="top"></a>
 
@@ -33,9 +33,9 @@
 
 | Prefix | Meaning | Scope |
 | --- | --- | --- |
-| DP | Decision made | Decisions made |
-| DA | Open decision | Open decisions |
-| DF | To do | Open decisions, To do |
+| DM | Decision made | Decisions made |
+| DO | Open decision | Open decisions |
+| TD | Todo | Open decisions, Todo |
 | RF | Reference | References |
 
 [↑ Back to top](#top) · [← Back]({{LINK_PARENT}})
@@ -50,27 +50,20 @@
 <a id="s-decisions-made"></a>
 ## Decisions made
 
-- <a id="dp1"></a>**DP1 — {{Title}}.** {{Text}}. Date: {{YYYY-MM-DD}}. Ref.: [RF1](#rf1), [{{document}}]({{link}}).
+- <a id="dm1"></a>**DM1 — {{Title}}.** {{Text}}. Date: {{YYYY-MM-DD}}. Ref.: [RF1](#rf1), [{{document}}]({{link}}).
 
 [↑ Back to top](#top) · [← Back]({{LINK_PARENT}})
 
 <a id="s-open-decisions"></a>
 ## Open decisions
 
-- <a id="da1"></a>**DA1 — {{Title}}.** {{Text}}.
-  - Owner: {{OWNER}}
-  - Due date: {{YYYY-MM-DD}}
-  - Ref.: [RF1](#rf1)
+- <a id="do1"></a>**DO1 — {{Title}}.** {{Text}}.
 
 ---
 
-### To do
+### Todo
 
-- <a id="df1"></a>**DF1 — {{Title}}.** {{Text}}.
-  - Status: to do
-  - Owner: {{OWNER}}
-  - Due date: {{YYYY-MM-DD}}
-  - Ref.: [RF1](#rf1)
+- <a id="td1"></a>**TD1 — {{Title}}.** {{Text}}.
 
 [↑ Back to top](#top) · [← Back]({{LINK_PARENT}})
 

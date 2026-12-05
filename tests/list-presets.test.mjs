@@ -29,6 +29,7 @@ test("lists all presets", () => {
   assert.equal(result.status, 0);
   assert.match(result.stdout, /\| ID \| Status \| Applies to \| Purpose \|/);
   assert.match(result.stdout, /\| project \| active \|/);
+  assert.match(result.stdout, /\| project-v1 \| disabled \|/);
   assert.match(result.stdout, /\| stitch-design \| active \|/);
   assert.match(result.stdout, /\| adr \| active \|/);
   assert.match(result.stdout, /\| todo-list \| active \|/);
