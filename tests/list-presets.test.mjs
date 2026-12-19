@@ -33,6 +33,7 @@ test("lists all presets", () => {
   assert.match(result.stdout, /\| stitch-design \| active \|/);
   assert.match(result.stdout, /\| adr \| active \|/);
   assert.match(result.stdout, /\| todo-list \| active \|/);
+  assert.match(result.stdout, /\| backlog \| active \|/);
   assert.match(result.stdout, /\| glossary \| active \|/);
   assert.match(result.stdout, /\| code-review \| active \|/);
   assert.match(result.stdout, /\| review-followup \| active \|/);

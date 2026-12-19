@@ -202,6 +202,7 @@ Built-in presets:
 | `risk-register` | Risks with likelihood, impact, owner, mitigation, and status. |
 | `checklist` | Repeatable checks with owners, expected results, and exceptions. |
 | `todo-list` | Open tasks with owner, priority, due date, and completed items. |
+| `backlog` | Minimal pending backlog items (`T#`) with struck-through done items. |
 
 Choose the narrowest preset. A specific preset such as `adr` takes precedence over `project` for the same document.
 
@@ -239,7 +240,7 @@ Flows are usage docs for people and agents, not templates or generated documents
 
 ## Templates and examples
 
-Use `skills/markdown-guide/templates/document.md` as the generic skeleton, `skills/markdown-guide/templates/code-review.md` for a review, `skills/markdown-guide/templates/review-followup.md` for review follow-up, `skills/markdown-guide/templates/acceptance-criteria.md` for Gherkin acceptance criteria, and `skills/markdown-guide/templates/{test-plan,risk-register,technical-design,development-plan,topic-index,release-notes,changelog}.md` for planning, indexing, and release documentation. Each preset also contains its own mandatory structure block, which can be used as the template for that document type. `skills/markdown-guide/examples/` contains complete, reusable references.
+Use `skills/markdown-guide/templates/document.md` as the generic skeleton, `skills/markdown-guide/templates/code-review.md` for a review, `skills/markdown-guide/templates/review-followup.md` for review follow-up, `skills/markdown-guide/templates/acceptance-criteria.md` for Gherkin acceptance criteria, and `skills/markdown-guide/templates/{backlog,test-plan,risk-register,technical-design,development-plan,topic-index,release-notes,changelog}.md` for planning, indexing, and release documentation. Each preset also contains its own mandatory structure block, which can be used as the template for that document type. `skills/markdown-guide/examples/` contains complete, reusable references.
 
 To create a custom template, use `/create-template <directory> <purpose>`. The command reads the built-in templates and presets, asks for missing details, and writes a reusable template with the same structure and placeholders.
 

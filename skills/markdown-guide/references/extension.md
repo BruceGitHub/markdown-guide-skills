@@ -187,5 +187,6 @@ Included presets:
 - `risk-register` — risks with likelihood, impact, owner, mitigation, and status.
 - `checklist` — repeatable checks with owners, expected results, and exceptions.
 - `todo-list` — open tasks with owner, priority, due date, and completed items.
+- `backlog` — minimal pending backlog items (`T#`) with struck-through done items.
 
 Every new preset follows the format above and does not modify the core.
