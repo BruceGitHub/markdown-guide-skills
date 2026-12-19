@@ -2,6 +2,20 @@
 
 Changes to the skill, newest first.
 
+## 3.0.0
+
+### Major Changes
+
+- c5cde18: Deprecate `project-v1` (DP/DA/DF) and update the `project` preset and template to v2.0.0 with `DM`/`DO`/`TD`/`RF`, optional content sections prompted before writing, and no `Status`/`Owner`/`Due date`/`Ref.` sub-fields on `DO`/`TD`.
+
+### Minor Changes
+
+- 56d574d: Add the minimal `backlog` preset and template with `T#` items (no sub-fields), `---` + `### Done` for completed or dropped items, and `Change history`.
+
+### Patch Changes
+
+- 84df408: Document the Live Markdown concept in the README.
+
 ## 2.0.0
 
 ### Major Changes

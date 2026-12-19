@@ -318,4 +318,4 @@ Use [`.github/pull_request_template.md`](./.github/pull_request_template.md) whe
 
 ## Version
 
-Current version: 2.0.0. See `CHANGELOG.md`.
+Current version: 3.0.0. See `CHANGELOG.md`.
