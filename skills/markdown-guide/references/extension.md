@@ -48,6 +48,7 @@ Fields:
 | `status` | yes | `active` or `disabled` |
 | `applies-to` | yes | document types or keywords |
 | `requires` | no | presets to load first |
+| `type` | no | `document` (default) or `bundle` for a multi-file template set |
 | `override` | no | replaced preset, custom presets only |
 
 Rules:
@@ -188,5 +189,6 @@ Included presets:
 - `checklist` — repeatable checks with owners, expected results, and exceptions.
 - `todo-list` — open tasks with owner, priority, due date, and completed items.
 - `backlog` — minimal pending backlog items (`T#`) with struck-through done items.
+- `report-bridge` — bundle preset (`type: bundle`) for a minimal multi-file set (`indice.md`, `backlog.md`, `plans.md`, `roadmap.md`, `learnings.md`, `template/bugs.md`, `template/entry.md`).
 
 Every new preset follows the format above and does not modify the core.

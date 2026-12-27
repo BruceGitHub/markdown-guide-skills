@@ -32,6 +32,7 @@ Presets add rules for a document type. Core rules stay active. A preset cannot r
 | checklist | [checklist.md](./checklist.md) | 1.0.0 | active | checklist, verification, operations | — |
 | todo-list | [todo-list.md](./todo-list.md) | 1.0.0 | active | todo, todo list, tasks, task list | — |
 | backlog | [backlog.md](./backlog.md) | 1.0.0 | active | backlog, product backlog, item list | — |
+| report-bridge | [report-bridge.md](./report-bridge.md) | 1.0.0 | active | report-bridge, report bridge, bundle, project docs bundle | backlog |
 
 ## Selection
 

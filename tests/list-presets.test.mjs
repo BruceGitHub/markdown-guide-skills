@@ -34,6 +34,7 @@ test("lists all presets", () => {
   assert.match(result.stdout, /\| adr \| active \|/);
   assert.match(result.stdout, /\| todo-list \| active \|/);
   assert.match(result.stdout, /\| backlog \| active \|/);
+  assert.match(result.stdout, /\| report-bridge \| active \|/);
   assert.match(result.stdout, /\| glossary \| active \|/);
   assert.match(result.stdout, /\| code-review \| active \|/);
   assert.match(result.stdout, /\| review-followup \| active \|/);
@@ -54,6 +55,13 @@ test("searches tracking and index presets", () => {
 
   assert.equal(index.status, 0);
   assert.match(index.stdout, /\| topic-index \| active \|/);
+});
+
+test("searches bundle presets", () => {
+  const bundle = run("bundle");
+
+  assert.equal(bundle.status, 0);
+  assert.match(bundle.stdout, /\| report-bridge \| active \|/);
 });
 
 test("searches planning presets", () => {
