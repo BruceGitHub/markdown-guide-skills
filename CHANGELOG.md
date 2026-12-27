@@ -2,6 +2,12 @@
 
 Changes to the skill, newest first.
 
+## 3.1.0
+
+### Minor Changes
+
+- 51f258c: Add the optional `type: bundle` preset field and the `report-bridge` bundle preset with its minimal multi-file template set in `skills/markdown-guide/templates/report-bridge/` (`indice.md`, `backlog.md`, `plans.md`, `roadmap.md`, `learnings.md`, `template/bugs.md`, `template/entry.md`).
+
 ## 3.0.0
 
 ### Major Changes
